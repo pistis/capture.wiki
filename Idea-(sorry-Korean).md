@@ -13,6 +13,7 @@
 * 기기의 와꾸에 이미지를 조합 : [Promotee](http://macnews.tistory.com/1583)
 * OS X Screen Shot : [OS X 화면 캡쳐 총 정리](http://macnews.tistory.com/498)
   * Command + Shift + 4  입력 후 캡처할 창에 커서를 올리고 Space 키 입력 → 그리고 클릭 (윈도우 캡쳐) (클릭시 Option키를 눌러 그림자 제거)
+* OS X 모하비 Screen Shot : [모하비-스크린샷-관련-총-정리](https://macinjune.com/all-posts/mac/tip/macos-%EB%AA%A8%ED%95%98%EB%B9%84-%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7-%EA%B4%80%EB%A0%A8-%EC%B4%9D-%EC%A0%95%EB%A6%AC/)
   * Preview -> 스크린샷
   * Grab -> 화면 캡쳐
   * Notes -> 화면에서 선택 부분 캡쳐
