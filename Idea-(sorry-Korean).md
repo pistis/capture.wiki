@@ -17,4 +17,5 @@
   * Grab -> 화면 캡쳐
   * Notes -> 화면에서 선택 부분 캡쳐
 * LittleSnapper ...
+* 꿀뷰 - 윈도우
 
