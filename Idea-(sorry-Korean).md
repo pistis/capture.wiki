@@ -10,5 +10,11 @@
   * 이미지 파일을 Icon에 드래그해 편집기 띄우기
   * 에디터 툴바가 이쁘다.
   * Screencast/Stream
-* LittleSnapper
+* 기기의 와꾸에 이미지를 조합 : [Promotee](http://macnews.tistory.com/1583)
+* OS X Screen Shot : [OS X 화면 캡쳐 총 정리](http://macnews.tistory.com/498)
+  * Command + Shift + 4  입력 후 캡처할 창에 커서를 올리고 Space 키 입력 → 그리고 클릭 (윈도우 캡쳐) (클릭시 Option키를 눌러 그림자 제거)
+  * Preview -> 스크린샷
+  * Grab -> 화면 캡쳐
+  * Notes -> 화면에서 선택 부분 캡쳐
+* LittleSnapper ...
 
