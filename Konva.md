@@ -8,6 +8,7 @@ action
 
 performance
 - [tip](https://konvajs.github.io/docs/performance/All_Performance_Tips.html)
+- [batchDraw](https://medium.com/htc-research-engineering-blog/konva-use-konva-to-create-annotation-tool-34409bfa822b)
 
 Transformer : selection
 - [konva issue](https://github.com/konvajs/konva/issues/323)
