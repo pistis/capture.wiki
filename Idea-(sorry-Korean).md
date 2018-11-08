@@ -1,4 +1,14 @@
 # Idea Notes
 ## 다른 캡쳐 프로그램들이 지원하는 기능들
-* 움직이는 gif 만들기
-* 화면에 모든 요소를 한번에 스크린샷 PNG 이미지 파일로 만들어주기
+* 움직이는 GIF 만들기 : [Giphy Capture](http://macnews.tistory.com/4353)
+* 화면에 모든 요소를 한번에 스크린샷 PNG 이미지 파일로 만들어주기 : [Capture All](http://macnews.tistory.com/4385)
+  * 요소 : 메뉴 막대에서부터 각종 윈도, 아이콘, Dock 등
+* 지원 촬영 : [ScreenShop PSD](http://macnews.tistory.com/1509)
+* 이미지 스크랩 : [Ember](http://macnews.tistory.com/1401)
+  * 스크랩을 하는 다양한 기능들이 있다.(촬영 시간대나 태그, 카테고리별로 분류하고 보관)
+* **전체 촬영, 화면 일부분 촬영, 윈도우 촬영, 돋보기, SNS 공유, 실시간 공유, 로그인, 업로드 설정 : [Monosnap](http://macnews.tistory.com/1064)**
+  * 이미지 파일을 Icon에 드래그해 편집기 띄우기
+  * 에디터 툴바가 이쁘다.
+  * Screencast/Stream
+* LittleSnapper
+
